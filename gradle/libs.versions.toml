@@ -9,7 +9,7 @@ dokka = "2.3.0"
 kotlinx-io = "0.9.3"
 mkdocs-build = "4.0.1"
 # Still alpha; this is the release built against Kotlin 2.4.10.
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 
 [libraries]
 jetbrains-annotations = { module = "org.jetbrains:annotations", version.ref = "jetbrains-annotations" }
