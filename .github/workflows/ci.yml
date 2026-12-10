@@ -25,7 +25,7 @@ jobs:
           submodules: recursive
       - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
-          version: 2026.11.14
+          version: 2026.12.3
       - run: ./gradlew build
 
   benchmark:
@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
       - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
-          version: 2026.11.14
+          version: 2026.12.3
       - name: Run benchmark
         run: |
           echo '## Benchmark' >> "$GITHUB_STEP_SUMMARY"
@@ -54,7 +54,7 @@ jobs:
           persist-credentials: false
       - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
-          version: 2026.11.14
+          version: 2026.12.3
       - run: mise run build:docs
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
@@ -69,7 +69,7 @@ jobs:
           persist-credentials: false
       - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
-          version: 2026.11.14
+          version: 2026.12.3
       - run: mise run check
 
   # Branch protection requires this job. always() still runs it after a needed
