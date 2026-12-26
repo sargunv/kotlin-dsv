@@ -11,9 +11,9 @@ steps {
     exclusive = true
   }
 
-  ["jactionlint"] = Builtins.jactionlint
+  ["arbitre"] = Builtins.arbitre
 
-  // jactionlint covers the `run:` blocks in workflows. Builtins.shellcheck
+  // arbitre covers the `run:` blocks in workflows. Builtins.shellcheck
   // also matches extensionless mise helpers via shebang.
   ["shellcheck"] = Builtins.shellcheck
 

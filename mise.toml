@@ -22,7 +22,7 @@ postinstall = ["hk install --mise"]
 [vars]
 dprint_version = "0.67.2"
 hk_version = "2.19.0"
-jactionlint_version = "2.7.2"
+arbitre_version = "3.1.0"
 java_version = "zulu-25.38.201.0"
 node_version = "26.15.1"
 python_version = "3.15.3"
@@ -33,7 +33,7 @@ xcodes_version = "2.2.1"
 "core:java" = "{{vars.java_version}}"
 "aqua:dprint/dprint" = "{{vars.dprint_version}}"
 "aqua:jdx/hk" = "{{vars.hk_version}}"
-"aqua:jdx/jactionlint" = "{{vars.jactionlint_version}}"
+"aqua:jdx/arbitre" = "{{vars.arbitre_version}}"
 "core:python" = "{{vars.python_version}}"
 "aqua:koalaman/shellcheck" = "{{vars.shellcheck_version}}"
 
