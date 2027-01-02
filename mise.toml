@@ -22,7 +22,7 @@ postinstall = ["hk install --mise"]
 [vars]
 dprint_version = "0.67.2"
 hk_version = "2.19.0"
-arbitre_version = "3.1.0"
+arbitre_version = "3.3.0"
 java_version = "zulu-25.38.201.0"
 node_version = "26.15.1"
 python_version = "3.15.3"

@@ -49,38 +49,38 @@ url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/917321791"
 provenance = "github-attestations"
 
 [[tools."aqua:jdx/arbitre"]]
-version = "3.1.0"
+version = "3.3.0"
 backend = "aqua:jdx/arbitre"
-specifiers = ["3.1.0"]
+specifiers = ["3.3.0"]
 
 [tools."aqua:jdx/arbitre"."platforms.linux-arm64"]
-checksum = "sha256:e0adaa491c40591e6220c27c305124bcf9dde8d0c8dfd9264965a92e7b893156"
-url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/903431484"
+checksum = "sha256:dde2ec0c77df98965b725c4d2a244210db5bbfb3035395019affb64f917344c4"
+url = "https://github.com/jdx/arbitre/releases/download/v3.3.0/arbitre_3.3.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/978712324"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/arbitre"."platforms.linux-x64"]
-checksum = "sha256:158fc62366da34cf3461e2b606ca64026c62bbc1c85b2e4b97d31a64ed9a13e9"
-url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/903431481"
+checksum = "sha256:56bae65c472f5ab3ce72501dbd3d8fa335a78d7f2148f01c1de57de71f437c76"
+url = "https://github.com/jdx/arbitre/releases/download/v3.3.0/arbitre_3.3.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/978712305"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/arbitre"."platforms.macos-arm64"]
-checksum = "sha256:930459d98e3006c5d1db3758971975f080d2e49600415a48c856d95f023f52e4"
-url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/903431399"
+checksum = "sha256:1b3df942e12039887fdfc53af27da50b88769629afad7bb32287e235a58133f5"
+url = "https://github.com/jdx/arbitre/releases/download/v3.3.0/arbitre_3.3.0_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/978712206"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/arbitre"."platforms.windows-arm64"]
-checksum = "sha256:eec5b0bcc878d3f82a1937a42ddccacbb0fd415855c31cd33b283b347f96c90f"
-url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_arm64.zip"
-url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/903431565"
+checksum = "sha256:944d90327ef41ae962b9d46bb61cfcf3c4032723d601b0d79dad7e0000ab9fe8"
+url = "https://github.com/jdx/arbitre/releases/download/v3.3.0/arbitre_3.3.0_windows_arm64.zip"
+url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/978712414"
 provenance = "github-attestations"
 
 [tools."aqua:jdx/arbitre"."platforms.windows-x64"]
-checksum = "sha256:90d7462c40342aff12c4205a388a400aa91ebeda896801b99ade879dbbd8f2fa"
-url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_amd64.zip"
-url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/903431530"
+checksum = "sha256:3bb5df90727ef4a3c6744b39b74f3be4a624a9631a76052b27493fe6401eeb21"
+url = "https://github.com/jdx/arbitre/releases/download/v3.3.0/arbitre_3.3.0_windows_amd64.zip"
+url_api = "https://api.github.com/repos/jdx/arbitre/releases/assets/978712404"
 provenance = "github-attestations"
 
 [[tools."aqua:jdx/hk"]]
