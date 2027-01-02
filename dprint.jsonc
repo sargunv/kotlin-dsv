@@ -27,7 +27,7 @@
   "ktfmt": { "style": "google", "lineWidth": 100 },
   // Digests are required on a bump; dprint reports the one it got.
   "plugins": [
-    "npm:@dprint/oxc@0.57.0@18483ea533acf46c16ee5ae3eb71e44ccfee14cbc1f036dd198d3cddb3b5c09b",
+    "npm:@dprint/oxc@0.58.0@05c4ca35d3dfd845400e851b6d4b075ab6b435ac3a7232bee73f105332c60540",
     "https://plugins.dprint.dev/sargunv/ktfmt-0.65.0.json@d355d4440dda00c0e315b5c39669f417bcfa76b64b68591fa1818f7a1f6b1005",
   ],
 }
