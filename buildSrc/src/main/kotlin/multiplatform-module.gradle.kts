@@ -16,7 +16,7 @@ kotlin {
     d8()
   }
 
-  wasmWasi { nodejs() }
+  wasmWasi { wasmtime() }
 
   // native tier 1
   macosArm64()
